@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style></style>
+</head>
+<body>
+    <div id="app">
+        <div id="wrapper">
+            <header>
+                <h1>Formulario Para Seu Futuro Cracha.</h1>
+            </header>
+            <main>
+                <label for="nome">Nome</label>
+                <input type="text" name="nome" id="nome" placeholder="digite nome">
+                <label for="datadenascimento">data de nascimento</label>
+                <input type="date" name="data de nascimento" id="datadenascimento">
+                <button id="enviar">Enviar</button>
+                <h3 id="h3"></h3>
+            </main>
+            <footer>Arthur Spazapan, Maria C. Bispo Kris G. Lima</footer>
+        </div>
+    </div>
+<script>
+    const h3 = document.getElementById('h3')
+    const botão = document.getElementById('enviar')
+    botão.addEventListener('click', () => {
+        const valorCard = {nome: document.getElementById('nome').value, datanascimento: document.getElementById('datadenascimento').value}
+        h3.innerText = `${valorCard.nome}, ${valorCard.datanascimento}`
+    })
+</script>
+</body>
+</html>
